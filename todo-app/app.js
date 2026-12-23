@@ -1,9 +1,10 @@
+import path from 'node:path'
 import express from 'express'
 
 const app = express()
 
 app.get('/', (req, res) => {
-  res.send('Hello World!')
+  res.sendFile(path.resolve('./index.html'))
 })
 
 export default app
